@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html class="no-js" lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio Adzra Nurul Aditama - Software Engineer & Product Engineer." />
+    <meta name="theme-color" content="#8750F7">
+
+    <title>Adzra Nurul Aditama | Portfolio</title>
+
+    <link rel="icon" type="image/png" href="./assets/img/favicon-adzra.png">
+    <link rel="apple-touch-icon" href="./assets/img/favicon-adzra.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/font-awesome-pro.min.css">
+    <link rel="stylesheet" href="assets/css/flaticon_gerold.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/backToTop.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/odometer-theme-default.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+<style>
+/* PROJECTS GRID FIX */
+.portfolio-section .portfolio-box {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+.portfolio-section .portfolio-sizer,
+.portfolio-section .gutter-sizer {
+    display: none !important;
+}
+
+.portfolio-section .portfolio-item {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    height: auto !important;
+}
+
+.portfolio-section .portfolio-item .image-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.portfolio-section .portfolio-item .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* MOBILE DUAL MOCKUP UNTUK SIPAR */
+.portfolio-section .portfolio-item .image-box.mobile-showcase {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 16px;
+    background: linear-gradient(135deg, rgba(135, 80, 247, 0.16), rgba(32, 16, 68, 0.42));
+}
+
+.mobile-showcase .phone-frame {
+    height: 100%;
+    aspect-ratio: 9 / 19.5;
+    border-radius: 18px;
+    padding: 4px;
+    background: #140c1c;
+    border: 1.5px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.mobile-showcase .phone-frame:nth-child(2) {
+    transform: translateY(6px);
+}
+
+.portfolio-item:hover .mobile-showcase .phone-frame:nth-child(1) {
+    transform: translateY(-3px);
+}
+
+.portfolio-item:hover .mobile-showcase .phone-frame:nth-child(2) {
+    transform: translateY(2px);
+}
+
+.mobile-showcase .phone-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 14px;
+    display: block;
+}
+
+.portfolio-section .portfolio-item .content-box {
+    position: relative;
+    width: 100%;
+    padding: 20px;
+}
+
+@media (max-width: 767px) {
+    .portfolio-section .portfolio-box {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+        </svg>
+        <div class="preloader-heading">
+            <div class="load-text">
+                <span>A</span><span>D</span><span>Z</span><span>R</span><span>A</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCROLL TO TOP -->
+    <div class="progress-wrap" id="scrollUp">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+
+    <!-- HEADER -->
+    <header class="tj-header-area header-absolute">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex flex-wrap align-items-center">
+
+                    <div class="header-info-list d-none d-md-inline-block">
+                        <ul class="ul-reset">
+                            <li>
+                                <a href="mailto:adzraaditama06@gmail.com">
+                                    adzraaditama06@gmail.com
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="header-menu">
+                        <nav>
+                            <ul>
+                                <li><a href="#intro">About</a></li>
+                                <li><a href="#pengalaman-kerja">Experience</a></li>
+                                <li><a href="#skill">Skills</a></li>
+                                <li><a href="#prestasi">Achievements</a></li>
+                                <li><a href="#pendidikan">Education</a></li>
+                                <li><a href="#karya-saya">Projects</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="header-button">
+                        <a href="https://wa.me/6285929939905" class="btn tj-btn-primary">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="menu-bar d-lg-none">
+                        <button>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STICKY HEADER -->
+    <header class="tj-header-area header-2 header-sticky sticky-out">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex flex-wrap align-items-center">
+
+                    <div class="header-info-list d-none d-md-inline-block">
+                        <ul class="ul-reset">
+                            <li>
+                                <a href="mailto:adzraaditama06@gmail.com">
+                                    adzraaditama06@gmail.com
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="header-menu">
+                        <nav>
+                            <ul>
+                                <li><a href="#intro">About</a></li>
+                                <li><a href="#pengalaman-kerja">Experience</a></li>
+                                <li><a href="#skill">Skills</a></li>
+                                <li><a href="#prestasi">Achievements</a></li>
+                                <li><a href="#pendidikan">Education</a></li>
+                                <li><a href="#karya-saya">Projects</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="header-button">
+                        <a href="https://wa.me/6285929939905" class="btn tj-btn-primary">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="menu-bar d-lg-none">
+                        <button>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="site-content" id="content">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section d-flex align-items-center" id="intro">
+            <div class="intro_text">
+                <svg viewBox="0 0 1320 300">
+                    <text x="50%" y="50%" text-anchor="middle">HELLO</text>
+                </svg>
+            </div>
+
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+                        <div class="hero-content-box">
+
+                            <span class="hero-sub-title wow fadeInLeft">
+                                Adzra Nurul Aditama
+                            </span>
+
+                            <h1 class="hero-title wow fadeInLeft">
+                                Software Engineer & Product Engineer
+                            </h1>
+
+                            <div class="hero-image-box d-md-none text-center">
+                                <img src="assets/img/hero/adzra.png" alt="Adzra Nurul Aditama">
+                            </div>
+
+                            <p class="lead">
+                                Saya mahasiswa D3 Sistem Informasi Telkom University
+                                yang memiliki ketertarikan pada software development
+                                dan product engineering. Memiliki pengalaman
+                                mengembangkan aplikasi web menggunakan Laravel,
+                                PHP, dan MySQL, serta mengintegrasikan fitur machine
+                                learning menggunakan Python dan FastAPI.
+                                Saya senang membangun solusi yang fungsional
+                                dengan memperhatikan kebutuhan dan pengalaman pengguna.
+                            </p>
+
+                            <div class="button-box d-flex flex-wrap align-items-center">
+                                <a href="assets/docs/CV-Adzra-Nurul-Aditama.pdf" class="btn tj-btn-secondary" target="_blank">
+                                    Download CV
+                                </a>
+
+                                <ul class="ul-reset social-icons">
+                                    <li>
+                                        <a href="http://www.linkedin.com/in/adzra-nurul-aditama/" target="_blank">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://github.com/AdzraNurulAditama" target="_blank">
+                                            <i class="fa-brands fa-github"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="mailto:adzraaditama06@gmail.com">
+                                            <i class="fa-regular fa-envelope"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 d-none d-md-block">
+                        <div class="hero-image-box text-center">
+                            <img src="assets/img/hero/adzra.png" alt="Adzra Nurul Aditama">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="services-section" id="pengalaman-kerja">
+            <div class="container">
+
+                <div class="section-header text-center">
+                    <h2 class="section-title">Pengalaman & Organisasi</h2>
+                    <p>Pengalaman berorganisasi, berkolaborasi, dan kegiatan kampus.</p>
+                </div>
+
+                <div class="resume-widget">
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2026 — Sekarang</div>
+                        <h3 class="resume-title">
+                            Human Resources — Society of Renewable Energy (SRE)
+                        </h3>
+                        <div class="institute">
+                            Telkom University.
+                            Memantau keterlibatan anggota, menjadi penghubung
+                            antaranggota dan divisi, serta mendukung pendataan,
+                            evaluasi, dan koordinasi anggota.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2026</div>
+                        <h3 class="resume-title">
+                            Event Organizer — International Seminar Java Business Competition
+                        </h3>
+                        <div class="institute">
+                            Telkom University. Menyusun rundown, mengatur alur acara,
+                            serta berkoordinasi dengan divisi terkait dan narasumber.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2025 — Sekarang</div>
+                        <h3 class="resume-title">
+                            Member Study Club — Chevalier Lab
+                        </h3>
+                        <div class="institute">
+                            Mengikuti kegiatan yang berfokus pada proses startup,
+                            mulai dari validasi masalah dan riset pasar hingga
+                            pengembangan solusi.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2024 — Sekarang</div>
+                        <h3 class="resume-title">
+                            Member — Google Developer Group (GDG)
+                        </h3>
+                        <div class="institute">Telkom University.</div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2025</div>
+                        <h3 class="resume-title">
+                            Staff Sponsor — Pekan Olahraga dan Seni
+                        </h3>
+                        <div class="institute">
+                            Fakultas Ilmu Terapan, Telkom University.
+                            Mengelola komunikasi dengan pihak sponsor
+                            dan berkolaborasi dengan tim.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills-section" id="skill">
+            <div class="container">
+
+                <div class="section-header text-center">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p>Teknologi dan tools yang saya gunakan.</p>
+                </div>
+
+                <div class="skills-widget d-flex flex-wrap justify-content-center align-items-center">
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">
+                                <img src="assets/img/icons/laravel.svg" alt="Laravel">
+                            </div>
+                        </div>
+                        <p>Laravel</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">PHP</div>
+                        </div>
+                        <p>PHP</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">
+                                <img src="assets/img/icons/python.svg" alt="Python">
+                            </div>
+                        </div>
+                        <p>Python</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">
+                                <img src="assets/img/icons/js.svg" alt="JavaScript">
+                            </div>
+                        </div>
+                        <p>JavaScript</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">
+                                <img src="assets/img/icons/figma.svg" alt="Figma">
+                            </div>
+                        </div>
+                        <p>Figma</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">API</div>
+                        </div>
+                        <p>FastAPI</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">DB</div>
+                        </div>
+                        <p>MySQL</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">HTML</div>
+                        </div>
+                        <p>HTML & CSS</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">JS</div>
+                        </div>
+                        <p>Node.js</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">Git</div>
+                        </div>
+                        <p>Git & GitHub</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-inner">
+                            <div class="icon-box">SEO</div>
+                        </div>
+                        <p>Google Search Console</p>
+                    </div>
+
+                </div>
+
+                <p class="text-center mt-4">
+                    Programming Languages: PHP, Python, Java, JavaScript
+                    <br>
+                    Soft Skills: Problem Solving, Teamwork & Collaboration,
+                    Communication, Adaptability, Time Management
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section class="services-section" id="prestasi">
+            <div class="container">
+
+                <div class="section-header text-center">
+                    <h2 class="section-title">Prestasi & Sertifikasi</h2>
+                    <p>Pencapaian kompetisi dan program pembelajaran.</p>
+                </div>
+
+                <div class="resume-widget">
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2026</div>
+                        <h3 class="resume-title">
+                            Semifinalis — Business Case Competition IYREF
+                        </h3>
+                        <div class="institute">
+                            Integrated Youth Renewable Energy Festival,
+                            Society of Renewable Energy — Institut Teknologi Bandung.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">2025</div>
+                        <h3 class="resume-title">
+                            Semifinalis — Bizionary Business Case Competition
+                        </h3>
+                        <div class="institute">
+                            HIMA Bisnis Internasional, Universitas Padjadjaran.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">Januari 2026</div>
+                        <h3 class="resume-title">
+                            Database Programming with SQL — Oracle Academy
+                        </h3>
+                        <div class="institute">
+                            Menyelesaikan seluruh coursework program
+                            Database Programming with SQL.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">Desember 2025</div>
+                        <h3 class="resume-title">
+                            Figma UI/UX Design Essential — Udemy
+                        </h3>
+                        <div class="institute">
+                            Mempelajari dasar perancangan antarmuka
+                            dan pengalaman pengguna menggunakan Figma.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">Agustus 2025</div>
+                        <h3 class="resume-title">
+                            Intro to Data Analytics — RevoU
+                        </h3>
+                        <div class="institute">
+                            Pelatihan dasar analisis data, eksplorasi data,
+                            dan pemrosesan data.
+                        </div>
+                    </div>
+
+                    <div class="resume-item col-md-12">
+                        <div class="time">Juli 2025</div>
+                        <h3 class="resume-title">
+                            Intro to Software Engineering — RevoU
+                        </h3>
+                        <div class="institute">
+                            Pelatihan konsep dasar software engineering
+                            dan fondasi pengembangan perangkat lunak.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section class="services-section" id="pendidikan">
+            <div class="container">
+
+                <div class="section-header text-center">
+                    <h2 class="section-title">Pendidikan</h2>
+                    <p>Latar belakang pendidikan saya.</p>
+                </div>
+
+                <div class="resume-widget">
+                    <div class="resume-item col-md-12">
+                        <div class="time">2024 — Sekarang</div>
+                        <h3 class="resume-title">Telkom University</h3>
+                        <div class="institute">
+                            Diploma III (D3) Sistem Informasi
+                            <br>
+                            Fakultas Ilmu Terapan
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="portfolio-section" id="karya-saya">
+            <div class="container">
+
+                <div class="section-header text-center">
+                    <h2 class="section-title">Selected Projects</h2>
+                    <p>Beberapa proyek yang saya kembangkan dan rancang.</p>
+                </div>
+
+                <div class="portfolio-box">
+
+                    <div class="portfolio-sizer"></div>
+                    <div class="gutter-sizer"></div>
+
+                    <!-- SAFAE -->
+                    <div class="portfolio-item branding">
+                        <div class="image-box">
+                            <img src="assets/img/portfolio-gallery/safae1.jpeg" alt="SAFAE Website">
+                        </div>
+                        <div class="content-box">
+                            <h3 class="portfolio-title">
+                                SAFAE — Website Baca & Tulis
+                            </h3>
+                            <p>
+                                Website baca dan tulis cerita dengan fitur
+                                publikasi buku, favorit, ulasan, riwayat membaca,
+                                serta rekomendasi buku menggunakan algoritma SVM.
+                                Laravel, PHP, MySQL, Python, FastAPI.
+                            </p>
+                            <div class="mt-2">
+                                <a href="https://github.com/AdzraNurulAditama/laravel-safae" target="_blank">
+                                    GitHub Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LEARNLYTICS -->
+                    <div class="portfolio-item uxui">
+                        <div class="image-box">
+                            <img src="assets/img/portfolio-gallery/learnlytics1.jpeg" alt="Learnlytics Website">
+                        </div>
+                        <div class="content-box">
+                            <h3 class="portfolio-title">
+                                Learnlytics — Prediksi Hasil Belajar
+                            </h3>
+                            <p>
+                                Aplikasi web prediksi hasil belajar siswa
+                                berbasis machine learning melalui input data
+                                dan unggah dataset, dilengkapi dashboard
+                                hasil prediksi. Python, PHP, MySQL.
+                            </p>
+                            <div class="mt-2">
+                                <a href="https://github.com/AdzraNurulAditama/dasildat-safae" target="_blank">
+                                    GitHub Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RUMAH KOST -->
+                    <div class="portfolio-item branding">
+                        <div class="image-box">
+                            <img src="assets/img/portfolio-gallery/rumah-kost1.jpeg" alt="Website Rumah Kost">
+                        </div>
+                        <div class="content-box">
+                            <h3 class="portfolio-title">
+                                Website Rumah Kost
+                            </h3>
+                            <p>
+                                Website informasi rumah kost untuk membantu
+                                pengguna mencari hunian, dengan pengelolaan
+                                data kamar, fasilitas, harga sewa, dan kontak.
+                                Laravel, PHP, MySQL.
+                            </p>
+                            <div class="mt-2">
+                                <a href="https://github.com/AdzraNurulAditama/rumahKost" target="_blank">
+                                    GitHub Repository
+                                </a>
+                                &nbsp;|&nbsp;
+                                <a href="https://rumahkostputri.com/" target="_blank">
+                                    Live Website
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SIPAR -->
+                    <div class="portfolio-item uxui">
+                        <div class="image-box mobile-showcase">
+                            <div class="phone-frame">
+                                <img src="assets/img/portfolio-gallery/sipar1.jpeg" alt="SIPAR Screen 1">
+                            </div>
+                            <div class="phone-frame">
+                                <img src="assets/img/portfolio-gallery/sipar2.jpeg" alt="SIPAR Screen 2">
+                            </div>
+                        </div>
+                        <div class="content-box">
+                            <h3 class="portfolio-title">
+                                SIPAR — Sistem Pencarian Air Bersih
+                            </h3>
+                            <p>
+                                Perancangan user flow, wireframe, dan
+                                high-fidelity prototype aplikasi pencarian
+                                sumber air bersih dengan fokus pada kemudahan
+                                penggunaan. Figma, UI/UX Design.
+                            </p>
+                            <div class="mt-2">
+                                <a href="https://www.figma.com/design/340QAS2sGtqeKvOVXyoLHx/afa?node-id=135-133&t=Z2w8x0VoqUoII919-1" target="_blank">
+                                    Figma Prototype
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="tj-footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+
+                    <div class="footer-menu">
+                        <nav>
+                            <ul>
+                                <li><a href="#intro">About</a></li>
+                                <li><a href="#pengalaman-kerja">Experience</a></li>
+                                <li><a href="#skill">Skills</a></li>
+                                <li><a href="#prestasi">Achievements</a></li>
+                                <li><a href="#pendidikan">Education</a></li>
+                                <li><a href="#karya-saya">Projects</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="copy-text">
+                        <p>
+                            &copy; 2026 Adzra Nurul Aditama.
+                            All rights reserved.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/nice-select.min.js"></script>
+    <script src="assets/js/backToTop.js"></script>
+    <script src="assets/js/smooth-scroll.js"></script>
+    <script src="assets/js/appear.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/one-page-nav.js"></script>
+    <script src="assets/js/lightcase.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/odometer.min.js"></script>
+    <script src="assets/js/magnific-popup.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
